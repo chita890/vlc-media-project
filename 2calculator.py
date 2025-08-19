@@ -42,4 +42,4 @@ for row in buttons:
 
 tk.Button(root, text="Clear", font=("Arial", 16), command=clear).pack(fill="both", padx=10, pady=5)
 
-root.mainloop()-
+root.mainloop()
